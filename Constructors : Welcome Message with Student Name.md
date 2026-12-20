@@ -13,6 +13,7 @@ To write a Python program that creates a **Student** class with a **default cons
 ## 🧾 Program
 class Student:
     def _init_(self,a):
+    
         self.a=a
     def get(self):
         self.a=input()
