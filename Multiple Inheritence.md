@@ -63,5 +63,5 @@ print(obj.Division(a, b))
 
 ## Output Example
 <img width="1259" height="246" alt="image" src="https://github.com/user-attachments/assets/e7990e93-2b9f-4519-87f2-4ef58ee4ec56" />
-## Result
+ Result
 Thus the program demonstrates multiple inheritance by performing basic arithmetic operations — Addition, Subtraction, and Division — using three classes has been executed successfully.
